@@ -1,0 +1,18 @@
+<html>
+
+<head>
+    <script src="https://aframe.io/releases/1.6.0/aframe.min.js"></script>
+</head>
+
+<body>
+    <a-scene background = "color:blue">
+        <a-box position ="0 1 -5" src = "dinono.png" animation ="property:rotation;to: 0 360 0; loop: true; dur: 15000" rotation "0 0 0"></a-box>
+        <a-image position = "0 1 0" src = "dinonono.png" scale = "2 2 2" animation ="property:rotation;to: 0 360 0; loop: true; dur: 5000" rotation "0 0 0"></a-image>
+        <a-plane position = "0 0 -10" width = "30" height = "30" rotation = "-90 0 0" color = "lightgreen"></a-plane>
+        <a-sphere position ="0 1000 1000" src = "meteorite.png" animation="property:position;to:0 1 0;dur:2000;loop:true"animation __rotation="property:rotation;to: 0 360 0; loop: true; dur: 15000"></a-sphere>
+        <a-sphere position ="0 6 0" src = "meteterite.jpg" animation="property:position;to:0 1 -5;dur:10000;loop:true"animation __rotation="property:rotation;to: 0 360 0; loop: true; dur: 15000"></a-sphere>
+        <a-entity position = "0 6 0"><a-camera></a-camera></a-entity>
+    </a-scene>
+</body>
+
+</html>
